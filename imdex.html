@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List Lengkap - LPK 3A</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>📝 To-Do List</h1>
+
+    <!-- Form Tambah Tugas -->
+    <form id="form-todo">
+      <input type="text" id="input-todo" placeholder="Tulis tugas baru..." required>
+      <select id="select-prioritas" title="Pilih Prioritas">
+        <option value="Rendah">Rendah</option>
+        <option value="Sedang" selected>Sedang</option>
+        <option value="Tinggi">Tinggi</option>
+      </select>
+      <button type="submit">Tambah</button>
+    </form>
+
+    <!-- Kontrol Pencarian & Filter -->
+    <div class="controls">
+      <input type="text" id="input-cari" placeholder="🔍 Cari tugas...">
+      <div class="filters">
+        <button type="button" class="filter-btn active" data-filter="semua">Semua</button>
+        <button type="button" class="filter-btn" data-filter="belum">Belum</button>
+        <button type="button" class="filter-btn" data-filter="selesai">Selesai</button>
+      </div>
+    </div>
+
+    <!-- Statistik & Hapus Massal -->
+    <div class="info-bar">
+      <p id="stats">0 tugas belum selesai</p>
+      <button type="button" id="btn-hapus-selesai">Hapus Selesai</button>
+    </div>
+
+    <!-- Daftar Tugas -->
+    <ul id="list-todo"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
